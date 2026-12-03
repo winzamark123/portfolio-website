@@ -123,6 +123,11 @@ export const ExperienceProps = [
 
 export const OSSContributions = [
   {
+    org: 'sozercan',
+    repo: 'kaset',
+    pr_url: 'https://github.com/sozercan/kaset/',
+  },
+  {
     org: 'zed-industries',
     repo: 'zed',
     pr_url: 'https://github.com/zed-industries/zed/',
